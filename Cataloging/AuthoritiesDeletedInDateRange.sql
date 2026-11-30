@@ -11,7 +11,7 @@ returns table(
 	voc_id text,
 	subj_use text,
 	username text,
-	del_date date
+	del_date text
 )
 as $$
 	select distinct aa.heading_type,
@@ -21,7 +21,7 @@ as $$
 			else 'yes'
 		end as subj_use,
 		u.username,
-		aa.updated_date::date as del_date
+		to_char(aa.updated_date::date, 'YYYY-MM-DD') as del_date
 	from folio_entities_links.authority_archive__ aa
 		inner join folio_users.users__t u 
 			on aa.updated_by_user_id = u.id 
