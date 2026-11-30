@@ -6,11 +6,12 @@ create function auth_deletes_by_dates(
 	end_date text
 )
 returns table(
-	tag text,
+	heading_type text,
 	heading text,
 	voc_id text,
 	subj_use text,
-	username text
+	username text,
+	del_date date
 )
 as $$
 	select distinct aa.heading_type,
