@@ -1,5 +1,5 @@
 {
-	"displayName": "Cataloging: Bibs Touched by User in Date Range",
+	"displayName": "Cataloging: Bibs Touched by User in Details",
 	"description": "Lists each bibliographic record touched by the specified user in the specified range of dates.",
 	"instructions": "Enter your Folio login name exactly, all letters should be lowercase. Enter starting and ending dates as a 4-digit year, a hyphen, a 2-digit month, a hyphen and a 2-digit day. Example: 2027-04-01 ",
 	"parameters": [
