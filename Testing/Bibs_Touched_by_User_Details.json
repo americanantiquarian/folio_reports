@@ -1,7 +1,7 @@
 {
 	"displayName": "Cataloging: Bibs Touched by User Details",
 	"description": "Lists each bibliographic record touched by the specified user in the specified range of dates.",
-	"instructions": "Enter your Folio login name exactly, all letters should be lowercase. Enter starting and ending dates as a 4-digit year, a hyphen, a 2-digit month, a hyphen and a 2-digit day. Example: 2027-04-01<br/>To activate links, export as a .csv file and import to a Google Sheet.",
+	"instructions": "Enter your Folio login name exactly, all letters should be lowercase. Enter starting and ending dates as a 4-digit year, a hyphen, a 2-digit month, a hyphen and a 2-digit day. Example: 2027-04-01\nTo activate links, export as a .csv file and import to a Google Sheet.",
 	"parameters": [
 		{
 			"name": "uname",
