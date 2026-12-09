@@ -1,7 +1,7 @@
---metadb:function bibs_touched_by_user_in_dates
+--metadb:function bibs_touched_by_user_details
 
-drop function if exists bibs_touched_by_user_in_dates;
-create function bibs_touched_by_user_in_dates(
+drop function if exists bibs_touched_by_user_details;
+create function bibs_touched_by_user_details(
 	uname text,
 	start_date text,
 	end_date text
