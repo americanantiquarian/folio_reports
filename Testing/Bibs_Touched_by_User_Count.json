@@ -1,0 +1,25 @@
+{
+	"displayName": "Cataloging: Bibs Touched by User Count",
+	"description": "Returns one row with a count of unique bibliographic records touched by the specified user in the specified range of dates.",
+	"instructions": "Enter your Folio login name exactly, all letters should be lowercase. Enter starting and ending dates as a 4-digit year, a hyphen, a 2-digit month, a hyphen and a 2-digit day. Example: 2027-04-01 ",
+	"parameters": [
+		{
+			"name": "uname",
+			"displayName": "Enter your Folio login name:",
+			"type": "text",
+			"required": true
+		},
+{
+			"name": "start_date",
+			"displayName": "Enter the starting date:",
+			"type": "text",
+			"required": true
+		},
+		{
+			"name": "end_date",
+			"displayName": "Enter the ending date:",
+			"type": "text",
+			"required": true
+		}
+	]
+}
