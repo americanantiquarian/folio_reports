@@ -8,7 +8,7 @@ create function search_subj_or_genre_by_vocab(
 returns table(
 	bid_id text,
 	heading text,
-  vocab as text
+  	vocab text
 )
 as $$
   select jsonb_extract_path_text(i."jsonb", 'hrid') as bib_id,
