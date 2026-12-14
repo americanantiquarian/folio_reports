@@ -15,8 +15,8 @@
 			"type": "text",
 			"required": true,
 			"controlled.fetchOptions": {
-    			"wsapiPath": "mod-inventory-storage",
-    			"resultPath": "subject_source",
+    			"wsapiPath": "subject-sources",
+    			"resultPath": "properties.items.properties",
     			"queryField": "code",
     			"displaySpec": "{{name}}"
   			}
