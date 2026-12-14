@@ -15,8 +15,8 @@
 			"type": "text",
 			"required": true,
 			"controlled.fetchOptions": {
-    			"wsapiPath": "folio_inventory",
-    			"resultPath": "subject_source__t",
+    			"wsapiPath": "mod-inventory-storage",
+    			"resultPath": "subject_source",
     			"queryField": "code",
     			"displaySpec": "{{name}}"
   			}
