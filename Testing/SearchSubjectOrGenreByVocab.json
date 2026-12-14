@@ -1,0 +1,19 @@
+{
+	"displayName": "Cataloging: Search Subject/Genre by Vocabulary",
+	"description": "Performs a left-anchored search on Instance subject and genre terms, limited to the vocabularyyou select.",
+	"instructions": "Enter the term you want to search, with exact capitalization and punctuation. Enter two hyphens before subdivisions. Then select the vocabulary code. ",
+	"parameters": [
+		{
+			"name": " ",
+			"displayName": " :",
+			"type": " ",
+			"required": true
+		},
+		{
+			"name": " ",
+			"displayName": " :",
+			"type": " ",
+			"required": true
+		}
+	]
+}
