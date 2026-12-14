@@ -18,7 +18,7 @@
     			"wsapiPath": "folio_inventory",
     			"resultPath": "subject_source__t",
     			"queryField": "code",
-    			"displaySpec": '{{name}}',
+    			"displaySpec": '{{name}}'
   			}
 		}
 	]
