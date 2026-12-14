@@ -1,7 +1,7 @@
 {
 	"displayName": "Cataloging: Search Subject/Genre by Vocabulary",
 	"description": "Performs a left-anchored search on Instance subject and genre terms, limited to the vocabulary you select.",
-	"instructions": "Enter the term you want to search, with exact capitalization and punctuation. Enter two hyphens before subdivisions. Add a percent sign at the end of the term to find all headings beginning with that them. Then select the vocabulary code.",
+	"instructions": "Enter the term you want to search, with exact capitalization and punctuation, but do not enter the final period. Enter two hyphens before subdivisions. Add a percent sign at the end of the term to find all headings beginning with that term. Then select the vocabulary code.",
 	"parameters": [
 		{
 			"name": "search_me",
