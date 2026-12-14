@@ -13,7 +13,7 @@
 			"name": "voc_code",
 			"displayName": "Choose vocabulary code:",
 			"type": "text",
-			"required": true
+			"required": true,
 			"controlled.fetchOptions": {
     			"wsapiPath": "folio_inventory",
     			"resultPath": "subject_source__t",
