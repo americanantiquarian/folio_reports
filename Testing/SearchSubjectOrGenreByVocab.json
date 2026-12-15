@@ -17,6 +17,7 @@
 			"controlled.fetchOptions": {
     			"wsapiPath": "subject-sources",
 				"query": "code <> \"\"",
+				"limit": 25,
     			"resultPath": "subjectSources",
     			"queryField": "code",
     			"displaySpec": "{{code}} -- {{name}}"
