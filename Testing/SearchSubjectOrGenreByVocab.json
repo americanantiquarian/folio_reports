@@ -16,9 +16,9 @@
 			"required": true,
 			"controlled.fetchOptions": {
     			"wsapiPath": "subject-sources",
-				"query": 'code = ""',
+				"query": "code = \"\"",
     			"resultPath": "subjectSources",
-    			"queryField": 'code',
+    			"queryField": "code",
     			"displaySpec": "{{name}}"
   			}
 		}
