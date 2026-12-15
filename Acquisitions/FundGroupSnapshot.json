@@ -1,0 +1,33 @@
+{
+    "displayName": "Acquisitions: Fund Group Snapshot for Fiscal Year",
+    "description": "Reports summary information for the specified fund group for the specified fiscal year.",
+    "instructions": "Select a fiscal year code and a fund group from the drop-down boxes.",
+    "parameters": [
+        {
+            "name": "FY_code",
+            "displayName": "Select fiscal year code:",
+            "type": "text",
+            "required": true,
+			      "controlled.fetchOptions": {
+    			      "wsapiPath": "finance/fiscal-years",
+				        "limit": 50,
+    			      "resultPath": "fiscalYears",
+    			      "queryField": "code",
+    			      "displaySpec": "{{code}} -- {{name}}"
+  			    }
+        },
+        {
+            "name": "FGroup_code",
+            "displayName": "Select fund group:",
+            "type": "text",
+            "required": true,
+			      "controlled.fetchOptions": {
+    			      "wsapiPath": "finance/groups",
+				        "limit": 25,
+    			      "resultPath": "groups",
+    			      "queryField": "code",
+    			      "displaySpec": "{{name}}"
+  			    }
+        }
+    ]
+}
