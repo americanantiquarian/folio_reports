@@ -9,7 +9,7 @@
             "type": "text",
             "required": true,
 			"controlled.fetchOptions": {
-    			"wsapiPath": "fiscal-years",
+    			"wsapiPath": "finance/fiscal-years",
 				"limit": 50,
     			"resultPath": "fiscalYears",
     			"queryField": "code",
