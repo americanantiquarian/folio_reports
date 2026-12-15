@@ -7,11 +7,14 @@
             "name": "FY_code",
             "displayName": "Select fiscal year code:",
             "type": "text",
-			"controlled.options": [
-				"FY2026",
-				"FY2027"
-			],
-            "required": true
+            "required": true,
+			"controlled.fetchOptions": {
+    			"wsapiPath": "fiscal-years",
+				"limit": 50,
+    			"resultPath": "fiscalYears",
+    			"queryField": "code",
+    			"displaySpec": "{{code}} -- {{name}}"
+  			}
         }
     ]
 }
