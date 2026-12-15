@@ -16,3 +16,6 @@ Inputs: Cataloger's code used in 583 subfield $k (Action agent) and starting and
 + *MetadbRefreshTimes*<br/>
 Lists the tables in Metadb which are refreshed less frequently, along with the start and end times for their last update. This includes the marc__t table, which refreshes approximately once an hour, and all tables in the folio_derived schema, which are refreshed overnight.
    - Folio Reporting does not correctly interpret the *timestamptz* data type, so the UTC offset is hard-coded into this query and will require manual editing when switching between Standard and Daylight Savings time.
++ *SearchSubjectOrGenreByVocab*<br/>
+hoo
+   - Uses call to another table to create the subject source input dropdown.
