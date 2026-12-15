@@ -22,7 +22,7 @@ as $$
 	)
 	select jsonb_extract_path_text(i."jsonb", 'hrid') as bib_id,
 		sub_pool->>'value' as heading,
-		sst.name as vocab,
+		sst.code as vocab,
 		bib_url.ustem||jsonb_extract_path_text(i."jsonb", 'hrid') as bib_link
 	from folio_inventory."instance" i 
 		cross join lateral jsonb_path_query(i."jsonb", '$.subjects[*]') sub_pool
