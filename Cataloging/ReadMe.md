@@ -7,7 +7,9 @@ Lists counts of Authority records in the catalog for each vocabulary in use with
 + *AuthoritiesDeletedInDateRange*<br/>
 Lists headings and vocabulary id number for authority records deleted in the specified range of dates (inclusive).
 + *Bibs_Touched_by_User_Count*</br>
-Returns a count of unique bibliographic records saved by the specified user in the specified date range
+Returns a count of unique bibliographic records saved by the specified user in the specified date range.
++ *Bibs_Touched_by_User_Details*<br/>
+Lists the hrid, title and a Folio link for every record saved by the specified user in the specified date range.
 + *CallNumberGenerators*<br/>
 Lists all call number generators currently enabled for use in the Inventory app.
 + *Individual583Summary*<br/>
