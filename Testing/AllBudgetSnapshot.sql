@@ -43,8 +43,10 @@ as $$
 		((bud.initial_allocation + bud.allocation_to - bud.allocation_from + bud.net_transfers) - (bud.encumbered + bud.awaiting_payment + bud.expenditures - bud.credits))::money as CalcAvailBalance
 	from folio_finance.budget__t bud
 	inner join folio_finance.fund__t fun
+		--in live database, fund__t.id is in text format, in test it's a uuid
 		on bud.fund_id::uuid = fun.id
 	inner join folio_finance.group_fund_fiscal_year__t gffy
+		--in live database, budget__t.id is in text format, in test it's a uuid
 		on bud.id = gffy.budget_id::uuid
 	inner join folio_finance.groups__t gps
 		on gffy.group_id::uuid = gps.id
