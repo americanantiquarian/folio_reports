@@ -1,7 +1,7 @@
 {
-    "displayName": "Acquisitions: Budget Snapshot for Fiscal Year",
-    "description": "Reports summary information for all fund budgets for the specified fiscal year, sorted by fund group",
-    "instructions": "Select a fiscal year code from the drop-down box.",
+    "displayName": "Acquisitions: Fund Group Snapshot for Fiscal Year",
+    "description": "Reports summary information for the specified fund group for the specified fiscal year.",
+    "instructions": "Select a fiscal year code and a fund group from the drop-down boxes.",
     "parameters": [
         {
             "name": "FY_code",
